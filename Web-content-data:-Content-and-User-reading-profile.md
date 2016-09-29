@@ -11,9 +11,18 @@ iid, title, category, keyword
 
 ## Content data
 
-Each line contains item id (iid) and its content (content contains no tab or end of line character)
+Each line contains item id (iid) and its content (content contains no tab or end of line character).
+
+We release two versions of this data. One for original content and one for segmented content.
+
+### Plain content
 ```
 iid, content
+```
+
+### Segmented content
+```
+iid, segmented_content
 ```
 
 # User profile
