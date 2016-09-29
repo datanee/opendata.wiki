@@ -3,19 +3,17 @@
 ## Meta data
 
 Each line contains item id (iid), title, category and keyword.
+
+Title, category and keyword contain no tab or end of line character.
 ```
 iid, title, category, keyword
 ```
 
 ## Content data
 
-Content data is json array
+Each line contains item id (iid) and its content (content contains no tab or end of line character)
 ```
-[
-{"iid":0, "content":"content of iid 0"},
-{"iid":0, "content":"content of iid 1"},
-...
-]
+iid, content
 ```
 
 # User profile
