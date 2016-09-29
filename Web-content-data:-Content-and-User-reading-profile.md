@@ -1,3 +1,7 @@
+We release a sample of website data, it contains web content and user reading behavior. We hope this data will help your research or experiment.
+
+Any problem of dead link, bad data format, please send report to datanee.com@gmail.com or tunghatt@gmail.com.
+
 # Content
 
 ## Meta data
