@@ -15,19 +15,19 @@ user_profile  : define what content user read
 
 #### Data Sept 6 - Oct 6, 2016. Plain text version.
 
- - Item content
+ - [Download](https://github.com/datanee/storage001/raw/master/2016_09_06-2016_10_06/otoxemay.vn_item_content.gz) item content data
 
- - Item metadata
+ - [Download](https://github.com/datanee/storage001/raw/master/2016_09_06-2016_10_06/otoxemay.vn_item_metadata.gz) item metadata data
 
- - User profile data
+ - [Download](https://github.com/datanee/storage001/raw/master/2016_09_06-2016_10_06/otoxemay.vn_user_profile.gz) user profile data
 
 #### Data Sept 6 - Oct 6, 2016. Segmented text version.
 
- - Item content
+ - [Download](https://github.com/datanee/storage001/raw/master/2016_09_06-2016_10_06/otoxemay.vn_item_content_tokenized.gz) item content segmented data
 
- - Item metadata
+ - [Download](https://github.com/datanee/storage001/raw/master/2016_09_06-2016_10_06/otoxemay.vn_item_metadata_tokenized.gz) item metadata segmented data
 
- - User profile data
+ - [Download](https://github.com/datanee/storage001/raw/master/2016_09_06-2016_10_06/otoxemay.vn_user_profile.gz) user profile data
 
 # Data format
 
