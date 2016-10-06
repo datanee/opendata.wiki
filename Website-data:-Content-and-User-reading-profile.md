@@ -11,9 +11,9 @@ user_profile  : define what content user read
 
 ## Download
 
-### Pack 1. Website [otoxemay.vn](http://www.otoxemay.vn/)
+### Pack 1. Website [otoxemay.vn](http://www.otoxemay.vn/), data from Sept 6 to Oct 6, 2016
 
-#### Data Sept 6 - Oct 6, 2016. Plain text version.
+#### Plain text version.
 
  - [Download](https://github.com/datanee/storage001/raw/master/2016_09_06-2016_10_06/otoxemay.vn_item_content.gz) item content data
 
@@ -21,7 +21,7 @@ user_profile  : define what content user read
 
  - [Download](https://github.com/datanee/storage001/raw/master/2016_09_06-2016_10_06/otoxemay.vn_user_profile.gz) user profile data
 
-#### Data Sept 6 - Oct 6, 2016. Segmented text version.
+#### Segmented text version.
 
  - [Download](https://github.com/datanee/storage001/raw/master/2016_09_06-2016_10_06/otoxemay.vn_item_content_tokenized.gz) item content segmented data
 
